@@ -6,8 +6,8 @@ min_sample_size: 20
 
 links:
   # Live Streamlit app for this project (leave "" until deployed)
-  this_app_url: ""
+  this_app_url: "https://bsc-cx-audit.streamlit.app"
   # Companion project: BSC Repeat Customer Value Model
-  value_model_app_url: ""          # live app, "" until deployed
+  value_model_app_url: "https://bsc-repeat-model.streamlit.app"
   value_model_repo_url: "https://github.com/rie4i0k/bsc-repeat-model"
   this_repo_url: "https://github.com/rie4i0k/bsc-cx-audit"

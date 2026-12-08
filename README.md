@@ -2,7 +2,8 @@
 
 **Finds where first-time buyers of an Indian D2C grooming brand have a bad experience, by product category and sales channel, using public reviews and test orders.**
 
-[![Download the Excel workbook](https://img.shields.io/badge/download-Excel%20workbook-B08D57?style=for-the-badge)](https://github.com/rie4i0k/bsc-cx-audit/raw/main/excel/BSC_Customer_Dropoff_Audit_SYNTHETIC_SAMPLE.xlsx)
+[![Live demo](https://img.shields.io/badge/live%20demo-open%20the%20app-2F5D62?style=for-the-badge)](https://bsc-cx-audit.streamlit.app)
+&nbsp; [![Download the Excel workbook](https://img.shields.io/badge/download-Excel%20workbook-B08D57?style=for-the-badge)](https://github.com/rie4i0k/bsc-cx-audit/raw/main/excel/BSC_Customer_Dropoff_Audit_SYNTHETIC_SAMPLE.xlsx)
 &nbsp; [![Companion project: Repeat Customer Value Model](https://img.shields.io/badge/companion-Repeat%20Customer%20Value%20Model-2F5D62?style=for-the-badge)](https://github.com/rie4i0k/bsc-repeat-model)
 
 > Independent portfolio project by Riya R Kamath. Not affiliated with or endorsed by Bombay Shaving Company. Uses public information and synthetic sample data.
@@ -19,7 +20,7 @@ BSC's parent company grew revenue 139% to ₹634.7 Cr in FY26 and spent ₹158 C
 
 ## 2. How the two projects connect
 
-This is the first half of a closed loop. The audit measures where buyers drop off. The [**Repeat Customer Value Model**](https://github.com/rie4i0k/bsc-repeat-model) puts a rupee value on each drop-off point and ranks what to fix first. After a fix, the audit is run again to measure the change.
+This is the first half of a closed loop. The audit measures where buyers drop off. The [**Repeat Customer Value Model**](https://github.com/rie4i0k/bsc-repeat-model) ([live app](https://bsc-repeat-model.streamlit.app)) puts a rupee value on each drop-off point and ranks what to fix first. After a fix, the audit is run again to measure the change.
 
 ```mermaid
 flowchart LR
@@ -56,7 +57,7 @@ The test suite recalculates the workbook and checks every issue rate and KPI mat
 | **Test orders** | On-time delivery, order accuracy, support response time and resolution rate from test orders, plus promised vs actual delivery time by channel. |
 | **Export** | Download `issue_rates.csv` for the value model, plus blank templates for collecting real data. |
 
-The same analysis also runs as an interactive Streamlit app (run it locally with the commands in section 6). The sidebar switches between the sample data and your own CSVs, and filters by platform, category, channel and date.
+The same analysis also runs as an interactive web app: **[open the live app](https://bsc-cx-audit.streamlit.app)** (no sign-in needed; if it has been idle it takes about 30 seconds to wake up). The sidebar switches between the sample data and your own CSVs, and filters by platform, category, channel and date.
 
 ![Overview tab](docs/overview.png)
 ![Where customers drop off](docs/dropoff.png)
