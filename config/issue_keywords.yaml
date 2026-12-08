@@ -1,0 +1,147 @@
+# Keyword rules used by src/classify.py to tag each review.
+#
+# How it works (deliberately simple and transparent):
+#   - Review text is lower-cased.
+#   - If ANY phrase in a list appears in the text, the review gets that tag.
+#   - A review can get several tags (e.g. late AND damaged).
+#   - Phrases are matched on word boundaries, so "late" does not match "plate".
+#   - A review with no tag at all is flagged needs_manual_review.
+#
+# Edit these lists freely. Add Hinglish / regional phrasing you see in real reviews.
+
+issue_types:
+  delivery_delay:
+    label: "Delivery delay"
+    keywords:
+      - late
+      - delayed
+      - delay
+      - still not delivered
+      - not delivered
+      - took a week
+      - took two weeks
+      - took 10 days
+      - waiting for
+      - never arrived
+      - did not arrive
+      - didn't arrive
+      - slow delivery
+      - delivery was slow
+      - beyond the promised date
+      - after the promised date
+
+  wrong_or_missing_item:
+    label: "Wrong or missing item"
+    keywords:
+      - wrong item
+      - wrong product
+      - wrong shade
+      - wrong variant
+      - different product
+      - missing
+      - not included
+      - empty box
+      - only one
+      - incomplete
+      - received someone else
+      - instead of
+
+  product_quality:
+    label: "Product quality"
+    keywords:
+      - broke
+      - broken
+      - stopped working
+      - not working
+      - doesn't work
+      - does not work
+      - dead on arrival
+      - leaking
+      - leaked
+      - damaged
+      - cuts
+      - nicks
+      - irritation
+      - rash
+      - burning
+      - blunt
+      - rust
+      - battery died
+      - poor quality
+      - cheap plastic
+      - defective
+
+  warranty_or_support:
+    label: "Warranty or support"
+    keywords:
+      - customer care
+      - customer service
+      - customer support
+      - support team
+      - no response
+      - no reply
+      - nobody responded
+      - warranty
+      - helpline
+      - raised a ticket
+      - complaint
+      - emailed
+      - chat support
+
+  refund_or_return:
+    label: "Refund or return"
+    keywords:
+      - refund
+      - return
+      - returned
+      - money back
+      - replacement
+      - exchange
+      - cancelled
+      - pickup
+
+  pricing_or_value:
+    label: "Pricing or value"
+    keywords:
+      - overpriced
+      - too expensive
+      - expensive
+      - not worth
+      - waste of money
+      - high price
+      - price is too high
+      - price hike
+      - costly
+      - cheaper elsewhere
+      - value for money is poor
+      - small quantity
+
+positive:
+  label: "Positive"
+  # If any of these phrases appear, the review is NOT tagged positive
+  # (stops "not value for money" counting as praise).
+  blockers:
+    - not value for money
+    - value for money is poor
+    - not happy
+    - not great
+    - not smooth
+    - not recommend
+  keywords:
+    - love
+    - loved
+    - great
+    - excellent
+    - smooth shave
+    - smooth
+    - recommend
+    - value for money
+    - happy
+    - perfect
+    - works well
+    - good quality
+    - fast delivery
+    - quick delivery
+    - arrived early
+    - will buy again
+    - repurchase

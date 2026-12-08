@@ -1,0 +1,1 @@
+order_id,order_date,channel_type,platform,product_name,product_category,promised_delivery_days,actual_delivery_days,correct_item,complete_order,packaging_ok,support_contacted,support_response_hours,issue_resolved,notes
