@@ -1,122 +1,187 @@
 # BSC Customer Drop-off Audit
 
-**Finds where first-time buyers of an Indian D2C grooming brand have a bad experience, by product category and sales channel, using public reviews and test orders.**
+**Where do first-time buyers have a bad experience? This project finds out, by product and by sales channel.**
 
 [![Live demo](https://img.shields.io/badge/live%20demo-open%20the%20app-2F5D62?style=for-the-badge)](https://bsc-cx-audit.streamlit.app)
 &nbsp; [![Download the Excel workbook](https://img.shields.io/badge/download-Excel%20workbook-B08D57?style=for-the-badge)](https://github.com/rie4i0k/bsc-cx-audit/raw/main/excel/BSC_Customer_Dropoff_Audit_SYNTHETIC_SAMPLE.xlsx)
-&nbsp; [![Companion project: Repeat Customer Value Model](https://img.shields.io/badge/companion-Repeat%20Customer%20Value%20Model-2F5D62?style=for-the-badge)](https://github.com/rie4i0k/bsc-repeat-model)
+&nbsp; [![Part 2: Repeat Customer Value Model](https://img.shields.io/badge/part%202-Repeat%20Customer%20Value%20Model-2F5D62?style=for-the-badge)](https://github.com/rie4i0k/bsc-repeat-model)
 
 > Independent portfolio project by Riya R Kamath. Not affiliated with or endorsed by Bombay Shaving Company. Uses public information and synthetic sample data.
 
-> **SYNTHETIC SAMPLE DATA.** The data bundled in this repo is invented so the app runs out of the box. None of the numbers in the app or screenshots are findings about Bombay Shaving Company.
+> **SYNTHETIC SAMPLE DATA.** The reviews and orders in this project are made up to show how the method works. None of the numbers are real findings about Bombay Shaving Company.
 
 ---
 
-## 1. The business question
+## In one minute
 
-**How can BSC turn more first-time buyers into repeat customers?**
+**The question.** How can BSC turn more first-time buyers into repeat customers?
 
-BSC's parent company grew revenue 139% to ₹634.7 Cr in FY26 and spent ₹158 Cr on advertising. At that scale, every customer who comes back on their own is one fewer customer to win through paid media, so repeat purchase is one of the most valuable levers a D2C brand has. A first order that arrives late, arrives wrong, or leads to a frustrating support chat makes a second order less likely. This audit finds **where** those first experiences go wrong, so effort can go to the right product category and channel.
+**Why it matters.** BSC's parent company grew revenue 139% to ₹634.7 Cr in FY26 and spent ₹158 Cr on advertising. Every customer who comes back on their own is one less customer that has to be won through paid ads. But a first order that arrives late, arrives wrong, or ends in a frustrating support chat makes a second order less likely.
 
-## 2. How the two projects connect
+**What this project does.** It reads what buyers say in public reviews, and what happens when you place test orders, and shows **which problems happen most, for which products, on which channels** (marketplaces, quick commerce, the brand's own website).
 
-This is the first half of a closed loop. The audit measures where buyers drop off. The [**Repeat Customer Value Model**](https://github.com/rie4i0k/bsc-repeat-model) ([live app](https://bsc-repeat-model.streamlit.app)) puts a rupee value on each drop-off point and ranks what to fix first. After a fix, the audit is run again to measure the change.
+**What happens next.** The results feed [Part 2, the Repeat Customer Value Model](https://github.com/rie4i0k/bsc-repeat-model), which works out what each problem costs in rupees and which fix to do first.
+
+---
+
+## How to explore it, step by step
+
+You can use the **live app** (click the button at the top, nothing to install) or the **Excel workbook** (same results, as a spreadsheet).
+
+### In the live app
+
+**Step 1. Open the app** at [bsc-cx-audit.streamlit.app](https://bsc-cx-audit.streamlit.app).
+If nobody has used it for a while it shows a "wake up" button. Click it and wait about 30 seconds.
+
+**Step 2. Read the Overview tab.** It states the question and shows four headline numbers: how many reviews were read, the average star rating, how often test orders arrived on time, and how often they arrived correct and complete.
+
+![Overview tab](docs/overview.png)
+
+**Step 3. Open "Where customers drop off".** This is the main result.
+- The **heatmap** is a grid of products (rows) × sales channels (columns). **Darker squares = more buyers had a problem there.**
+- Each square shows the percentage and *n*, the number of reviews behind it. Squares marked **"low sample"** have fewer than 20 reviews, so treat them as a hint, not a conclusion.
+- Use the drop-down to look at one problem at a time (for example, only late deliveries).
+- The **bar chart** below ranks the problems from most to least common.
+
+![Where customers drop off](docs/dropoff.png)
+
+**Step 4. Open "Review explorer"** to see the reviews behind the numbers. Each review shows the problems it was tagged with. You can search (try "refund"), and if a tag looks wrong you can **change it in the "Manual tags (override)" column**. The charts update straight away.
+
+![Review explorer](docs/explorer.png)
+
+**Step 5. Open "Test orders"** to see results from orders placed and tracked by hand: on-time delivery, order accuracy, how long support took to reply, and how often problems got solved. A chart compares the delivery time promised with the time it actually took, for each channel.
+
+**Step 6. Open "Export".** Here you can download the results file (`issue_rates.csv`) that Part 2 uses, the Excel workbook, and blank templates for collecting real data.
+
+**Optional: use the sidebar on the left** to filter by platform (Amazon, Flipkart and so on), product, channel or date. Every tab updates.
+
+### In the Excel workbook
+
+[Download it here](https://github.com/rie4i0k/bsc-cx-audit/raw/main/excel/BSC_Customer_Dropoff_Audit_SYNTHETIC_SAMPLE.xlsx). It opens in Excel, Google Sheets or Numbers. Go through the tabs in this order:
+
+| Step | Sheet | What you'll find |
+|---|---|---|
+| 1 | **Read Me** | What the workbook is and how the sheets connect. |
+| 2 | **Heatmap** | The main result: the same product × channel grid, colour-coded. |
+| 3 | **Issue Rates** | Every number behind the heatmap. Grey rows have too few reviews to be reliable. |
+| 4 | **Reviews** | Every review, with a 1 or 0 for each problem. **Blue cells are editable**: change a 0 to a 1 and every sheet recalculates. |
+| 5 | **Test Order KPIs** | On-time, accuracy, support response time and resolution rate, by channel. |
+
+---
+
+## How it works, step by step
+
+**Step 1. Collect the data by hand.**
+Public reviews are copied from Amazon, Flipkart, Nykaa, the brand's website and others into a simple spreadsheet. Test orders are placed and tracked: when they arrived, whether the right item came, and how support responded. No automated scraping is used, because marketplaces don't allow it.
+
+**Step 2. Tag each review with the problems it mentions.**
+Each review is checked against a plain list of keywords (for example, "late", "delayed" or "took a week" means *delivery delay*). There are six problem types:
+
+| Problem | Example words that trigger it |
+|---|---|
+| Delivery delay | late, delayed, took a week, never arrived |
+| Wrong or missing item | wrong item, missing, empty box |
+| Product quality | broke, stopped working, leaked, blunt |
+| Warranty or support | customer care, no response, warranty |
+| Refund or return | refund, return, replacement |
+| Pricing or value | overpriced, too expensive, not worth |
+
+A review can have more than one tag. Reviews that match nothing are flagged for a person to check. The full word list is in [`config/issue_keywords.yaml`](config/issue_keywords.yaml), so anyone can see exactly why a review was tagged.
+
+**Step 3. Count, for each product and channel.**
+> *Example:* 20 reviews of razors bought on marketplaces. 4 of them mention late delivery.
+> **Issue rate = 4 ÷ 20 = 20%** of razor buyers on marketplaces mention a delivery delay.
+
+This is repeated for every product × channel × problem.
+
+**Step 4. Flag small samples.** Any square based on fewer than 20 reviews is marked *low sample*. Four reviews out of five sounds alarming, but five reviews isn't enough to be sure.
+
+**Step 5. Hand the results to Part 2.** The rates are saved as `outputs/issue_rates.csv`. The [value model](https://github.com/rie4i0k/bsc-repeat-model) reads this file directly from GitHub and turns each rate into a rupee cost.
+
+---
+
+## How the two projects connect
 
 ```mermaid
 flowchart LR
-    A["Customer Drop-off Audit<br/>(this repo)"] -->|issue_rates.csv| B["Repeat Customer<br/>Value Model"]
-    B -->|ranked fixes| C["Fix the top<br/>drop-off point"]
-    C --> D["Re-audit"]
+    A["1. This audit<br/>finds where buyers drop off"] -->|issue_rates.csv| B["2. Value model<br/>puts a ₹ cost on each problem"]
+    B -->|ranked list of fixes| C["3. Fix the<br/>top problem"]
+    C --> D["4. Run the<br/>audit again"]
     D -->|new issue_rates.csv| B
 ```
 
-The hand-off file is [`outputs/issue_rates.csv`](outputs/issue_rates.csv). The value model reads it straight from this repo on GitHub.
+After a fix, the audit is run again and the value model compares before and after, to show how much value the fix recovered.
 
-## 3. The Excel workbook (start here)
+---
 
-**[Download the audit workbook](https://github.com/rie4i0k/bsc-cx-audit/raw/main/excel/BSC_Customer_Dropoff_Audit_SYNTHETIC_SAMPLE.xlsx)** (`excel/BSC_Customer_Dropoff_Audit_SYNTHETIC_SAMPLE.xlsx`). No install needed; it opens in Excel, Google Sheets or Numbers.
+## What to keep in mind
 
-| Sheet | What it holds |
-|---|---|
-| **Read Me** | The question, how the sheets connect, colour key and limitations. |
-| **Reviews** | Every review with 1/0 issue tags in blue. Change a tag to re-classify a review by hand; every other sheet updates. |
-| **Issue Rates** | Issue rate for each category × channel × issue, sample size and a low-sample flag, all formulas. Same columns as the hand-off file for the value model. |
-| **Heatmap** | Share of reviews with at least one issue, by category × channel, colour-coded, plus the most common problems. |
-| **Test Orders** / **Test Order KPIs** | Test-order log and on-time delivery, order accuracy, support response time and resolution rate by channel. |
-| **Settings** | The low-sample threshold (20 by default). |
+- **Small samples.** A few reviews per square can swing a percentage a lot, so low-sample squares are clearly marked.
+- **Reviews lean negative.** Unhappy customers write more reviews, so these rates overstate how often problems really happen. They're best used to compare squares with each other. Part 2 corrects for this with an adjustable factor.
+- **Keyword tagging is simple.** It can miss sarcasm or phrases it hasn't been given. That's why manual re-tagging exists.
+- **Sample data is made up.** Product names are generic on purpose.
 
-The test suite recalculates the workbook and checks every issue rate and KPI matches the Python analysis exactly, with no formula errors.
+---
 
-## 4. The interactive app
+## For technical readers
 
-| Tab | What you see |
-|---|---|
-| **Overview** | The business question, headline numbers (reviews analysed, average rating, on-time delivery, order accuracy) and how to read the page. |
-| **Where customers drop off** | A heatmap of issue rate by product category × channel, with low-sample cells marked, and a ranked bar chart of the most common problems. |
-| **Review explorer** | Every review with its tags. Search, filter, and re-tag any review by hand; the charts and export update straight away. |
-| **Test orders** | On-time delivery, order accuracy, support response time and resolution rate from test orders, plus promised vs actual delivery time by channel. |
-| **Export** | Download `issue_rates.csv` for the value model, plus blank templates for collecting real data. |
+<details>
+<summary><b>Run it on your own computer</b></summary>
 
-The same analysis also runs as an interactive web app: **[open the live app](https://bsc-cx-audit.streamlit.app)** (no sign-in needed; if it has been idle it takes about 30 seconds to wake up). The sidebar switches between the sample data and your own CSVs, and filters by platform, category, channel and date.
-
-![Overview tab](docs/overview.png)
-![Where customers drop off](docs/dropoff.png)
-![Review explorer with manual re-tagging](docs/explorer.png)
-
-## 5. Method, in plain English
-
-1. **Collect.** Public reviews are copied by hand into [`data/templates/reviews_template.csv`](data/templates/reviews_template.csv), and test orders are logged in [`data/templates/test_orders_template.csv`](data/templates/test_orders_template.csv). No web scraping: marketplaces prohibit it.
-2. **Tag.** Each review is matched against keyword lists in [`config/issue_keywords.yaml`](config/issue_keywords.yaml) and tagged with any of six problems (delivery delay, wrong or missing item, product quality, warranty or support, refund or return, pricing or value) or as positive. A review can have several tags. Reviews that match nothing are flagged for a manual look. The rules are deliberately simple so anyone can check why a review got a tag.
-3. **Measure.** *Issue rate* = reviews in a category × channel cell that mention a problem ÷ all reviews in that cell.
-4. **Flag thin data.** Any cell with fewer than 20 data points is marked *low sample* (threshold set in [`config/settings.yaml`](config/settings.yaml)).
-5. **Test orders.** On-time % = orders delivered on or before the promised day. Accuracy % = orders with the correct item **and** complete. Support response = average hours to first reply. Resolution % = support cases marked resolved.
-
-## 6. Using it with real data
-
-1. Download the two templates (Export tab, or from `data/templates/`).
-2. Fill them in by hand from public reviews and your own test orders. Keep them in `data/real/`, which git ignores, so nothing is published by accident.
-3. In the app, choose **Upload my CSVs** in the sidebar, or rebuild the workbook from your files (`src/excel.py`).
-4. Read the **Review explorer** for reviews flagged *needs manual review* and fix any wrong tags.
-5. Download `issue_rates.csv` from the Export tab and upload it to the value model. To publish it for the model to read automatically, replace `outputs/issue_rates.csv` and set `"data_source": "real"` in `outputs/issue_rates_meta.json`.
-
-Run it locally (Python 3.11):
+Needs Python 3.11.
 
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run app.py          # the app
+python -m pytest              # 22 tests
+python -m src.analyse         # rebuild outputs/issue_rates.csv
+python -m src.excel           # rebuild the Excel workbook
 ```
+</details>
 
-```bash
-python -m pytest          # tests
-python -m src.analyse     # rebuild outputs/issue_rates.csv from the sample data
-python -m src.excel       # rebuild the Excel workbook
+<details>
+<summary><b>Use it with real data</b></summary>
+
+1. Download the two templates (Export tab, or [`data/templates/`](data/templates/)).
+2. Fill them in from public reviews and your own test orders. Save them in `data/real/`; that folder is never uploaded to GitHub.
+3. In the app's sidebar choose **Upload my CSVs**.
+4. In **Review explorer**, tick *Needs manual review only* and fix any wrong tags.
+5. Download `issue_rates.csv` from the Export tab and upload it to the value model. To publish it for the model to read automatically, replace `outputs/issue_rates.csv` and set `"data_source": "real"` in `outputs/issue_rates_meta.json`.
+</details>
+
+<details>
+<summary><b>Formulas used</b></summary>
+
+- Issue rate = reviews in a product × channel cell tagged with the problem ÷ all reviews in that cell.
+- Low sample = fewer than 20 data points (set in [`config/settings.yaml`](config/settings.yaml)).
+- On-time % = test orders delivered on or before the promised day ÷ all test orders.
+- Order accuracy % = orders with the correct item **and** complete ÷ all test orders.
+- Support response = average hours to first reply, for orders where support was contacted.
+- Resolution % = support cases marked resolved ÷ support cases.
+
+The Excel workbook uses the same formulas as live Excel formulas, and the tests check that both give identical results.
+</details>
+
+<details>
+<summary><b>What's in each folder</b></summary>
+
 ```
-
-## 7. Limitations
-
-- **Small samples.** A handful of reviews per cell can swing a rate a lot. Low-sample cells are flagged and should be treated as leads, not conclusions.
-- **Public reviews skew negative.** Unhappy customers are more likely to write a review, so issue rates overstate how often problems happen. They are most useful for comparing cells with each other. The value model applies an editable *review bias adjustment* for this reason.
-- **Keyword tagging is blunt.** It misses sarcasm, negation and Hinglish phrasing it has not been told about. The manual override exists for this.
-- **Synthetic sample data.** Everything bundled in this repo is invented to demonstrate the method. Product names are generic placeholders on purpose.
-- **Snapshot in time.** Results describe the period the reviews were collected in.
-
-## 8. Project structure
-
+app.py                      the web app
+src/classify.py             keyword tagging and manual overrides
+src/analyse.py              issue rates and test-order KPIs
+src/excel.py                builds the Excel workbook
+src/ui.py                   shared look and feel
+config/issue_keywords.yaml  the keyword lists (edit freely)
+config/settings.yaml        low-sample threshold and links
+data/templates/             blank spreadsheets for collecting data
+data/sample/                SYNTHETIC sample data
+outputs/                    issue_rates.csv, the file Part 2 reads
+excel/                      the Excel workbook
+tests/                      automated tests
 ```
-app.py                     Streamlit app
-src/classify.py            keyword tagging + manual overrides
-src/analyse.py             issue rates, KPIs, writes outputs/issue_rates.csv
-src/excel.py               Excel version of the audit (live formulas)
-src/ui.py                  shared look and feel
-excel/                     the Excel workbook (built from the synthetic sample)
-config/issue_keywords.yaml keyword rules (edit freely)
-config/settings.yaml       low-sample threshold, links
-data/templates/            blank CSVs for hand collection
-data/sample/               SYNTHETIC sample data
-outputs/                   issue_rates.csv hand-off file (+ metadata)
-scripts/make_sample_data.py regenerates the synthetic sample
-tests/                     pytest suite
-```
+</details>
+
+---
 
 ## About me
 
