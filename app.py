@@ -19,6 +19,7 @@ from src.analyse import (
     issue_share_overall, load_orders, load_reviews, load_settings, order_kpis,
     order_kpis_by, review_kpis,
 )
+from src.excel import build_workbook
 from src.classify import ALL_TAGS, ISSUE_TYPES, apply_overrides, classify_reviews, load_rules
 
 st.set_page_config(page_title="BSC Customer Drop-off Audit", page_icon="◆", layout="wide",
@@ -354,6 +355,13 @@ with tabs[4]:
         else:
             st.button("Open the cost model → (live link coming soon)", disabled=True)
             st.markdown(f"Code: [{LINKS['value_model_repo_url'].replace('https://', '')}]({LINKS['value_model_repo_url']})")
+    ui.label("Excel version")
+    ui.body("The whole audit as one Excel workbook: reviews with editable tags, issue rates, a heatmap and "
+            "test-order KPIs, all as live formulas. Re-tag a review in Excel and every sheet updates.")
+    st.download_button("Download Excel workbook", build_workbook(reviews_raw, orders_raw, using_sample,
+                                                                 st.session_state.overrides),
+                       "bsc_customer_dropoff_audit.xlsx",
+                       "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet")
     ui.label("Templates for collecting real data")
     t1, t2 = st.columns(2)
     t1.download_button("Reviews template", (ROOT / "data/templates/reviews_template.csv").read_bytes(),
