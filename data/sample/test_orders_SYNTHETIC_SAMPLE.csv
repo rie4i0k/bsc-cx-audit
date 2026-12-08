@@ -1,0 +1,31 @@
+order_id,order_date,channel_type,platform,product_name,product_category,promised_delivery_days,actual_delivery_days,correct_item,complete_order,packaging_ok,support_contacted,support_response_hours,issue_resolved,notes
+T001,2026-11-08,Quick commerce,BigBasket,Sample razor (generic),Razor,1,1,Y,N,Y,Y,18,Y,SYNTHETIC test order
+T002,2026-11-01,Quick commerce,Other,Sample shaving foam (generic),Shaving consumables,1,1,Y,Y,Y,N,,,SYNTHETIC test order
+T003,2026-11-03,Quick commerce,Other,Sample razor (generic),Razor,1,1,Y,Y,Y,N,,,SYNTHETIC test order
+T004,2026-10-20,Quick commerce,BigBasket,Sample shaving foam (generic),Shaving consumables,1,1,Y,Y,Y,N,,,SYNTHETIC test order
+T005,2026-10-18,Quick commerce,Other,Sample razor (generic),Razor,1,1,Y,N,Y,N,,,SYNTHETIC test order
+T006,2026-10-24,Quick commerce,BigBasket,Sample shaving foam (generic),Shaving consumables,1,1,N,Y,Y,Y,52,N,SYNTHETIC test order
+T007,2026-11-01,Quick commerce,Other,Sample razor (generic),Razor,1,1,Y,Y,Y,N,,,SYNTHETIC test order
+T008,2026-10-27,Quick commerce,Other,Sample shaving foam (generic),Shaving consumables,1,2,Y,Y,Y,N,,,SYNTHETIC test order
+T009,2026-10-08,Quick commerce,BigBasket,Sample razor (generic),Razor,1,1,Y,N,Y,N,,,SYNTHETIC test order
+T010,2026-11-25,Quick commerce,BigBasket,Sample shaving foam (generic),Shaving consumables,1,1,Y,Y,Y,N,,,SYNTHETIC test order
+T011,2026-10-04,Marketplace,Nykaa,Sample razor (generic),Razor,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T012,2026-10-13,Marketplace,Flipkart,Sample beard trimmer (generic),Trimmer,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T013,2026-11-05,Marketplace,Nykaa,Sample perfume (generic),Fragrance,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T014,2026-11-11,Marketplace,Flipkart,Sample razor (generic),Razor,4,5,N,Y,Y,N,,,SYNTHETIC test order
+T015,2026-10-20,Marketplace,Flipkart,Sample beard trimmer (generic),Trimmer,4,3,Y,Y,Y,N,,,SYNTHETIC test order
+T016,2026-11-05,Marketplace,Nykaa,Sample perfume (generic),Fragrance,4,3,Y,Y,Y,N,,,SYNTHETIC test order
+T017,2026-11-05,Marketplace,Amazon,Sample razor (generic),Razor,4,4,Y,N,Y,N,,,SYNTHETIC test order
+T018,2026-10-13,Marketplace,Amazon,Sample beard trimmer (generic),Trimmer,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T019,2026-10-13,Marketplace,Amazon,Sample perfume (generic),Fragrance,4,6,Y,Y,Y,N,,,SYNTHETIC test order
+T020,2026-10-18,Marketplace,Flipkart,Sample razor (generic),Razor,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T021,2026-11-02,Marketplace,Nykaa,Sample beard trimmer (generic),Trimmer,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T022,2026-11-11,Marketplace,Flipkart,Sample perfume (generic),Fragrance,4,4,Y,Y,Y,N,,,SYNTHETIC test order
+T023,2026-11-15,Own website,BSC website,Sample beard trimmer (generic),Trimmer,5,5,Y,Y,N,Y,52,Y,SYNTHETIC test order
+T024,2026-10-10,Own website,BSC website,Sample face wash (generic),Skincare,5,8,Y,Y,Y,Y,52,N,SYNTHETIC test order
+T025,2026-11-19,Own website,BSC website,Sample beard trimmer (generic),Trimmer,5,8,Y,Y,Y,Y,2,N,SYNTHETIC test order
+T026,2026-11-10,Own website,BSC website,Sample face wash (generic),Skincare,5,6,Y,Y,Y,Y,2,Y,SYNTHETIC test order
+T027,2026-11-04,Own website,BSC website,Sample beard trimmer (generic),Trimmer,5,8,Y,Y,Y,Y,30,Y,SYNTHETIC test order
+T028,2026-11-15,Own website,BSC website,Sample face wash (generic),Skincare,5,6,Y,Y,Y,N,,,SYNTHETIC test order
+T029,2026-11-12,Own website,BSC website,Sample beard trimmer (generic),Trimmer,5,6,Y,Y,Y,Y,18,Y,SYNTHETIC test order
+T030,2026-10-19,Own website,BSC website,Sample face wash (generic),Skincare,5,7,Y,Y,Y,Y,6,Y,SYNTHETIC test order

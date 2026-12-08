@@ -1,0 +1,61 @@
+review_id,platform,product_name,product_category,channel_type,rating,review_date,review_text,source_url
+R001,Amazon,Sample razor (generic),Razor,Marketplace,4,2026-09-20,"Great product, works well.",https://example.com/synthetic/R001
+R002,Nykaa,Sample razor (generic),Razor,Marketplace,5,2026-09-10,"Smooth shave, will buy again.",https://example.com/synthetic/R002
+R003,Nykaa,Sample razor (generic),Razor,Marketplace,3,2026-11-22,Took a week to reach me.,https://example.com/synthetic/R003
+R004,Amazon,Sample razor (generic),Razor,Marketplace,3,2026-10-06,Feels overpriced for the quantity.,https://example.com/synthetic/R004
+R005,Nykaa,Sample razor (generic),Razor,Marketplace,4,2026-08-16,"Great product, works well.",https://example.com/synthetic/R005
+R006,Flipkart,Sample razor (generic),Razor,Marketplace,4,2026-09-16,Fast delivery and good quality.,https://example.com/synthetic/R006
+R007,Nykaa,Sample razor (generic),Razor,Marketplace,3,2026-10-06,Took a week to reach me.,https://example.com/synthetic/R007
+R008,Nykaa,Sample razor (generic),Razor,Marketplace,5,2026-11-22,Fast delivery and good quality.,https://example.com/synthetic/R008
+R009,Amazon,Sample razor (generic),Razor,Marketplace,3,2026-10-05,Asked for a replacement but the pickup was cancelled twice.,https://example.com/synthetic/R009
+R010,Flipkart,Sample razor (generic),Razor,Marketplace,3,2026-10-19,Delivery was delayed by four days. Stopped working after two weeks.,https://example.com/synthetic/R010
+R011,Amazon,Sample razor (generic),Razor,Marketplace,4,2026-06-22,"Excellent finish, would recommend.",https://example.com/synthetic/R011
+R012,Flipkart,Sample razor (generic),Razor,Marketplace,5,2026-11-04,"Excellent finish, would recommend.",https://example.com/synthetic/R012
+R013,Flipkart,Sample razor (generic),Razor,Marketplace,5,2026-09-09,"Excellent finish, would recommend.",https://example.com/synthetic/R013
+R014,Amazon,Sample razor (generic),Razor,Marketplace,1,2026-06-01,"Order arrived late, after the promised date. The bottle leaked in transit.",https://example.com/synthetic/R014
+R015,Nykaa,Sample razor (generic),Razor,Marketplace,2,2026-08-04,Refund took far too long to process.,https://example.com/synthetic/R015
+R016,Amazon,Sample razor (generic),Razor,Marketplace,4,2026-06-27,Fast delivery and good quality.,https://example.com/synthetic/R016
+R017,Amazon,Sample razor (generic),Razor,Marketplace,3,2026-11-24,"Average, nothing special.",https://example.com/synthetic/R017
+R018,Flipkart,Sample razor (generic),Razor,Marketplace,3,2026-07-13,One item was missing from the combo pack.,https://example.com/synthetic/R018
+R019,Flipkart,Sample razor (generic),Razor,Marketplace,4,2026-07-29,"Great product, works well.",https://example.com/synthetic/R019
+R020,Nykaa,Sample razor (generic),Razor,Marketplace,5,2026-08-29,Fast delivery and good quality.,https://example.com/synthetic/R020
+R021,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,1,2026-11-15,The bottle leaked in transit. Chat support kept transferring me.,https://example.com/synthetic/R021
+R022,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-09-20,Customer care gave no response for days.,https://example.com/synthetic/R022
+R023,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-07-14,Bought it as a gift for my brother.,https://example.com/synthetic/R023
+R024,Nykaa,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-08-29,Received a different product instead of what I ordered.,https://example.com/synthetic/R024
+R025,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,2,2026-07-20,The bottle leaked in transit.,https://example.com/synthetic/R025
+R026,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-06-16,Blade went blunt quickly and gave me nicks. Chat support kept transferring me.,https://example.com/synthetic/R026
+R027,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-10-15,Bought it as a gift for my brother.,https://example.com/synthetic/R027
+R028,Nykaa,Sample beard trimmer (generic),Trimmer,Marketplace,5,2026-07-01,"Great product, works well.",https://example.com/synthetic/R028
+R029,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,4,2026-06-11,"Great product, works well.",https://example.com/synthetic/R029
+R030,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,5,2026-09-24,"Great product, works well.",https://example.com/synthetic/R030
+R031,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-09-23,Raised a ticket under warranty and heard nothing back.,https://example.com/synthetic/R031
+R032,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-07-10,Chat support kept transferring me.,https://example.com/synthetic/R032
+R033,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-07-12,Chat support kept transferring me. Asked for a replacement but the pickup was cancelled twice.,https://example.com/synthetic/R033
+R034,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-06-24,Stopped working after two weeks.,https://example.com/synthetic/R034
+R035,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,1,2026-07-29,Received a different product instead of what I ordered. Refund took far too long to process.,https://example.com/synthetic/R035
+R036,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,2,2026-07-09,Stopped working after two weeks. Raised a ticket under warranty and heard nothing back.,https://example.com/synthetic/R036
+R037,Amazon,Sample beard trimmer (generic),Trimmer,Marketplace,5,2026-11-10,"Smooth shave, will buy again.",https://example.com/synthetic/R037
+R038,Flipkart,Sample beard trimmer (generic),Trimmer,Marketplace,3,2026-11-07,Delivery was delayed by four days. Raised a ticket under warranty and heard nothing back.,https://example.com/synthetic/R038
+R039,Nykaa,Sample beard trimmer (generic),Trimmer,Marketplace,2,2026-07-23,Stopped working after two weeks. Raised a ticket under warranty and heard nothing back.,https://example.com/synthetic/R039
+R040,Nykaa,Sample beard trimmer (generic),Trimmer,Marketplace,2,2026-09-30,Stopped working after two weeks. Asked for a replacement but the pickup was cancelled twice.,https://example.com/synthetic/R040
+R041,Other,Sample razor (generic),Razor,Quick commerce,5,2026-10-18,"Excellent finish, would recommend.",https://example.com/synthetic/R041
+R042,Other,Sample razor (generic),Razor,Quick commerce,4,2026-07-21,"Great product, works well.",https://example.com/synthetic/R042
+R043,BigBasket,Sample razor (generic),Razor,Quick commerce,5,2026-07-04,"Excellent finish, would recommend.",https://example.com/synthetic/R043
+R044,BigBasket,Sample razor (generic),Razor,Quick commerce,3,2026-06-15,One item was missing from the combo pack.,https://example.com/synthetic/R044
+R045,Other,Sample razor (generic),Razor,Quick commerce,3,2026-11-01,Received a different product instead of what I ordered.,https://example.com/synthetic/R045
+R046,BigBasket,Sample shaving foam (generic),Shaving consumables,Quick commerce,2,2026-08-08,One item was missing from the combo pack.,https://example.com/synthetic/R046
+R047,Other,Sample shaving foam (generic),Shaving consumables,Quick commerce,3,2026-08-02,Bought it as a gift for my brother.,https://example.com/synthetic/R047
+R048,BigBasket,Sample shaving foam (generic),Shaving consumables,Quick commerce,3,2026-06-01,Got the wrong variant in the box.,https://example.com/synthetic/R048
+R049,BigBasket,Sample shaving foam (generic),Shaving consumables,Quick commerce,2,2026-10-08,One item was missing from the combo pack. The bottle leaked in transit.,https://example.com/synthetic/R049
+R050,Other,Sample shaving foam (generic),Shaving consumables,Quick commerce,2,2026-10-29,Stopped working after two weeks.,https://example.com/synthetic/R050
+R051,BSC website,Sample beard trimmer (generic),Trimmer,Own website,2,2026-10-28,"Order arrived late, after the promised date. Chat support kept transferring me.",https://example.com/synthetic/R051
+R052,BSC website,Sample beard trimmer (generic),Trimmer,Own website,5,2026-07-09,"Excellent finish, would recommend.",https://example.com/synthetic/R052
+R053,BSC website,Sample beard trimmer (generic),Trimmer,Own website,2,2026-11-27,Delivery was delayed by four days.,https://example.com/synthetic/R053
+R054,BSC website,Sample beard trimmer (generic),Trimmer,Own website,3,2026-11-23,Chat support kept transferring me.,https://example.com/synthetic/R054
+R055,BSC website,Sample face wash (generic),Skincare,Own website,4,2026-06-11,"Great product, works well.",https://example.com/synthetic/R055
+R056,BSC website,Sample face wash (generic),Skincare,Own website,3,2026-10-21,Delivery was delayed by four days.,https://example.com/synthetic/R056
+R057,BSC website,Sample face wash (generic),Skincare,Own website,3,2026-06-01,Took a week to reach me. Feels overpriced for the quantity.,https://example.com/synthetic/R057
+R058,Nykaa,Sample perfume (generic),Fragrance,Marketplace,3,2026-06-17,Feels overpriced for the quantity.,https://example.com/synthetic/R058
+R059,Nykaa,Sample perfume (generic),Fragrance,Marketplace,4,2026-07-23,Fast delivery and good quality.,https://example.com/synthetic/R059
+R060,Flipkart,Sample perfume (generic),Fragrance,Marketplace,3,2026-06-20,Blade went blunt quickly and gave me nicks.,https://example.com/synthetic/R060
